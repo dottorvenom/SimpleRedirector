@@ -28,6 +28,11 @@ A client on another host that opens `https://192.168.0.1:9999` is served the
    back to the redirector address via `proxy_redirect` and `sub_filter`, so the
    client's browser stays on the proxy instead of "escaping" to the real site.
 
+```mermaid
+flowchart LR
+    A["https://192.168.0.1:9999"] --> B["https://www.binaryworld.it"]
+```
+
 Because of step 3, dynamic sites (WordPress and similar) usually work, but
 double-check: some generate URLs via JavaScript or store an absolute
 `siteurl`/`home` that may still need adjusting.
