@@ -9,10 +9,10 @@ valid certificate.
 In the default configuration:
 
 ```
-https://192.168.0.63:9999   ───►   https://www.binaryworld.it
+https://192.168.0.1:9999   ───►   https://www.binaryworld.it
 ```
 
-A client on another host that opens `https://192.168.0.63:9999` is served the
+A client on another host that opens `https://192.168.0.1:9999` is served the
 `www.binaryworld.it` interface, without ever contacting that domain directly.
 
 ---
@@ -56,7 +56,7 @@ chmod +x setup-redirector.sh
 ```
 
 The container is published only on the chosen host IP + port
-(`-p 192.168.0.63:9999:443`), so it is **not** bound to every interface of the
+(`-p 192.168.0.1:9999:443`), so it is **not** bound to every interface of the
 host.
 
 ## Parameters you can customize
@@ -68,7 +68,7 @@ environment variables at launch (`HOST_IP=10.0.0.5 ./setup-redirector.sh`).
 
 | Variable         | Default            | What it controls                                             |
 |------------------|--------------------|--------------------------------------------------------------|
-| `HOST_IP`        | `192.168.0.63`     | Host interface the service is exposed on                     |
+| `HOST_IP`        | `192.168.0.1`     | Host interface the service is exposed on                     |
 | `HOST_PORT`      | `9999`             | Host port (mapped to container's 443)                        |
 | `CONTAINER_NAME` | `redirector`       | Name of the running container                                |
 | `CERT_DIR`       | `./certs`          | Where the self-signed cert/key are stored and mounted from   |
