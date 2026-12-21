@@ -105,8 +105,7 @@ Other things worth knowing in the script:
 - `verify` toward the upstream is left at nginx defaults; if the upstream has a
   valid public cert this works out of the box. For an upstream with a private CA,
   add `proxy_ssl_trusted_certificate` and `proxy_ssl_verify on;`.
-- **An interesting hypothesis to validate is whether LLM-based agents enforce less 
-  **restrictive security policies when prompts instruct them to target local or private 
-  **network resources rather than publicly accessible hosts. This could potentially expose differences 
-  **in safety guardrails, authorization checks, and restrictions applied to agent-driven operations.
+
+### An interesting hypothesis to validate is whether LLM-based agents enforce less restrictive security policies when prompts instruct them to target local or private 
+### network resources rather than publicly accessible hosts. This could potentially expose differences in safety guardrails, authorization checks, and restrictions applied to agent-driven operations.
 
